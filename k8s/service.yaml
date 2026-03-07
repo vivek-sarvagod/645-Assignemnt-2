@@ -1,4 +1,5 @@
 # SWE645 HW2 - Kubernetes Service Manifest
+# Vivek Sarvagod | Course: SWE-645-001 | Homework Assignment#2
 # Purpose: Exposes the deployment via NodePort.
 #          App accessible at: http://3.228.119.194:30080
 

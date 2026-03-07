@@ -1,4 +1,5 @@
 # SWE645 HW2 – Dockerfile
+# Vivek Sarvagod | Course: SWE-645-001 | Homework Assignment#2
 # Purpose: Containerizes the HW1 Part 2 web application using Nginx as the web server.
 
 FROM nginx:1.25-alpine

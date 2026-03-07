@@ -1,4 +1,5 @@
 // SWE645 HW2 - Jenkinsfile
+// Vivek Sarvagod | Course: SWE-645-001 | Homework Assignment#2
 // Purpose: CI/CD pipeline — builds Docker image on every GitHub push, pushes to
 //          Docker Hub, and deploys to Rancher RKE2 Kubernetes via rolling update.
 
